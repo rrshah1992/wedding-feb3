@@ -211,7 +211,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     Live Countdown: "Time till we meet" -> 3rd February 2027, 9:50 AM IST
+     Live Countdown: "Time till we meet" -> 3rd February 2027, 9:00 AM IST
      ------------------------------------------------------------------------ */
   const TARGET_EPOCH = new Date('2027-02-03T09:00:00+05:30').getTime();
   const cdDays = document.getElementById('cdDays');
