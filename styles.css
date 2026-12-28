@@ -623,9 +623,9 @@ body.is-cover-active .audio-toggle {
 .copy-zone--closing {
   left: 5.5%;
   right: 29%;
-  top: 6%;
-  bottom: 37%;
-  gap: 1.05cqh;
+  top: 3%;
+  bottom: 47%;
+  gap: 0.9cqh;
 }
 
 /* Desktop 9:16 exact frame adjustments */
@@ -643,8 +643,8 @@ body.is-cover-active .audio-toggle {
   .copy-zone--closing {
     left: 6%;
     right: 32%;
-    top: 6%;
-    bottom: 37%;
+    top: 3%;
+    bottom: 47%;
   }
 }
 
@@ -720,10 +720,10 @@ body.is-cover-active .audio-toggle {
   font-family: var(--font-serif);
   font-weight: 600;
   font-size: clamp(14px, 3.7cqi, 18px);
-  line-height: 1.4;
+  line-height: 1.35;
   color: var(--ink);
-  text-wrap: pretty;
-  max-width: 23ch;
+  text-wrap: balance;
+  max-width: 24ch;
   text-shadow: 0 1px 10px rgba(215, 200, 184, 0.35);
 }
 
