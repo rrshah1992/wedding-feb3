@@ -129,34 +129,11 @@
       </section>
 
       <!-- =================================================================
-           Stage 2: Shubh Vivah — Paithani Emerald & Sacred Morning Incense
+           Stage 2: Hastmilap — Royal Arch Crimson & Full-Canvas Floating Embers
            ================================================================= -->
-      <section class="stage stage--marathi" id="page-marathi" data-index="2" data-theme="marathi" data-particles="marathi" aria-labelledby="heading-marathi">
+      <section class="stage stage--hastmilap" id="page-hastmilap" data-index="2" data-theme="hastmilap" data-particles="hastmilap" aria-labelledby="heading-hastmilap">
         <div class="stage__art" aria-hidden="true">
-          <img src="assets/05-marathi-lagna.jpg" alt="" width="576" height="1024" loading="eager" decoding="async">
-        </div>
-        <canvas class="stage__particles" aria-hidden="true"></canvas>
-        <div class="copy-zone copy-zone--marathi">
-          <h2 class="ceremony-script ceremony-script--marathi" id="heading-marathi">Shubh Vivah</h2>
-          <svg class="filigree anim-filigree" viewBox="0 0 112 12" width="96" height="11" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
-            <line x1="2" y1="6" x2="46" y2="6" stroke-opacity="0.55"/>
-            <polygon points="56,1.5 61.5,6 56,10.5 50.5,6"/>
-            <circle cx="56" cy="6" r="1.2" fill="currentColor" stroke="none"/>
-            <line x1="66" y1="6" x2="110" y2="6" stroke-opacity="0.55"/>
-          </svg>
-          <div class="ceremony-details">
-            <p class="detail-date anim-line-1">Wednesday · 3rd February 2027</p>
-            <p class="detail-time anim-line-2">Muhurat · 9 in the morning</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- =================================================================
-           Stage 3: Hastmilap — Royal Arch Crimson & Full-Canvas Floating Embers
-           ================================================================= -->
-      <section class="stage stage--hastmilap" id="page-hastmilap" data-index="3" data-theme="hastmilap" data-particles="hastmilap" aria-labelledby="heading-hastmilap">
-        <div class="stage__art" aria-hidden="true">
-          <img src="assets/06-hastmilap.jpg" alt="" width="576" height="1024" loading="lazy" decoding="async">
+          <img src="assets/06-hastmilap.jpg" alt="" width="576" height="1024" loading="eager" decoding="async">
         </div>
         <canvas class="stage__particles" aria-hidden="true"></canvas>
         <div class="copy-zone copy-zone--hastmilap">
@@ -175,9 +152,9 @@
       </section>
 
       <!-- =================================================================
-           Stage 4: Closing — Warm Blessing, Signature & "Time till we meet"
+           Stage 3: Closing — Warm Blessing, Signature & "Time till we meet"
            ================================================================= -->
-      <section class="stage stage--closing" id="page-closing" data-index="4" data-theme="closing" data-particles="closing" aria-labelledby="heading-closing">
+      <section class="stage stage--closing" id="page-closing" data-index="3" data-theme="closing" data-particles="closing" aria-labelledby="heading-closing">
         <div class="stage__art" aria-hidden="true">
           <img src="assets/07-closing.jpg" alt="" width="576" height="1024" loading="lazy" decoding="async">
         </div>
@@ -240,7 +217,7 @@
     <!-- Background music (plays at 50% volume whenever the invitation tab is active) -->
     <audio id="bgMusic" src="assets/bg-music.mp3" preload="auto" loop playsinline></audio>
 
-    <!-- Centered graphic-only scroll prompt (appears after 10s idle on scrollable stages 0–3) -->
+    <!-- Centered graphic-only scroll prompt (appears after 10s idle on scrollable stages 0–2) -->
     <button type="button" class="scroll-prompt" id="scrollPrompt" aria-label="Scroll to next page" aria-hidden="true" tabindex="-1">
       <span class="scroll-prompt__badge" aria-hidden="true">
         <svg class="scroll-prompt__svg" viewBox="0 0 44 56" width="38" height="48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
@@ -268,13 +245,12 @@
       </svg>
     </button>
 
-    <!-- Five-dot ceremony rail -->
+    <!-- Four-dot ceremony rail -->
     <nav class="dot-rail" aria-label="Invitation pages">
       <button type="button" class="dot-rail__btn" data-target="0" aria-label="Blessing" aria-current="step"><span class="dot-rail__pip"></span></button>
       <button type="button" class="dot-rail__btn" data-target="1" aria-label="Rohan and Manasi"><span class="dot-rail__pip"></span></button>
-      <button type="button" class="dot-rail__btn" data-target="2" aria-label="Shubh Vivah"><span class="dot-rail__pip"></span></button>
-      <button type="button" class="dot-rail__btn" data-target="3" aria-label="Hastmilap"><span class="dot-rail__pip"></span></button>
-      <button type="button" class="dot-rail__btn" data-target="4" aria-label="Closing and countdown"><span class="dot-rail__pip"></span></button>
+      <button type="button" class="dot-rail__btn" data-target="2" aria-label="Hastmilap"><span class="dot-rail__pip"></span></button>
+      <button type="button" class="dot-rail__btn" data-target="3" aria-label="Closing and countdown"><span class="dot-rail__pip"></span></button>
     </nav>
 
     <!-- Discreet ambient motion pause control -->

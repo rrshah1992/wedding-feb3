@@ -26,9 +26,8 @@
 /* Adaptive desktop backdrop tint harmonized to each painting */
 body[data-active-page="0"] { --backdrop-color: #211612; }
 body[data-active-page="1"] { --backdrop-color: #211612; }
-body[data-active-page="2"] { --backdrop-color: #131f19; }
-body[data-active-page="3"] { --backdrop-color: #261412; }
-body[data-active-page="4"] { --backdrop-color: #1c1614; }
+body[data-active-page="2"] { --backdrop-color: #261412; }
+body[data-active-page="3"] { --backdrop-color: #1c1614; }
 
 /* Base Reset — Mobile-First Touch & Safe-Area Ready */
 *, *::before, *::after {
@@ -176,17 +175,7 @@ html, body {
   --ornament: #7b4e0c;
 }
 
-/* Stage 2: Shubh Vivah — Deep Paithani Emerald, Auspicious Kumkum & Zari Gold */
-.stage--marathi {
-  background-color: #e1e3d6;
-  --hero-color: #0f4731;
-  --ink: #212b24;
-  --muted: #424f46;
-  --accent: #8e1726;
-  --ornament: #8a6218;
-}
-
-/* Stage 3: Hastmilap — Royal Arch Crimson, Sacred Havan Amber & Temple Gold */
+/* Stage 2: Hastmilap — Royal Arch Crimson, Sacred Havan Amber & Temple Gold */
 .stage--hastmilap {
   background-color: #f7e7c5;
   --hero-color: #7d141f;
@@ -196,7 +185,7 @@ html, body {
   --ornament: #9b6b1a;
 }
 
-/* Stage 4: Closing — Dusk Lantern Espresso & Wax-Seal Burgundy */
+/* Stage 3: Closing — Dusk Lantern Espresso & Wax-Seal Burgundy */
 .stage--closing {
   background-color: #a59484;
   --hero-color: #1b0f0d;
@@ -598,19 +587,10 @@ body.is-cover-active .audio-toggle {
 }
 
 /* ==========================================================================
-   Stages 2–4: Mobile-First Artwork-Mapped Copy Zones (360–430px primary)
+   Stages 2–3: Mobile-First Artwork-Mapped Copy Zones (360–430px primary)
    ========================================================================== */
 
-/* Stage 2: Shubh Vivah — Symmetrical center between twin teak pillars */
-.copy-zone--marathi {
-  left: 10%;
-  right: 11%;
-  top: 14%;
-  bottom: 44%;
-  gap: 2.1cqh;
-}
-
-/* Stage 3: Hastmilap — Generous right clearance so the 'p' never nears edge! */
+/* Stage 2: Hastmilap — Generous right clearance so the 'p' never nears edge! */
 .copy-zone--hastmilap {
   left: 23%;
   right: 12%;
@@ -619,7 +599,7 @@ body.is-cover-active .audio-toggle {
   gap: 2.0cqh;
 }
 
-/* Stage 4: Closing — Warm dusk wall left of lamp-lit doorway */
+/* Stage 3: Closing — Warm dusk wall left of lamp-lit doorway */
 .copy-zone--closing {
   left: 5.5%;
   right: 29%;
@@ -630,11 +610,6 @@ body.is-cover-active .audio-toggle {
 
 /* Desktop 9:16 exact frame adjustments */
 @media (min-width: 560px) {
-  .copy-zone--marathi {
-    left: 13%;
-    right: 13%;
-    top: 13%;
-  }
   .copy-zone--hastmilap {
     left: 31%;
     right: 7.5%;
@@ -649,7 +624,7 @@ body.is-cover-active .audio-toggle {
 }
 
 /* ==========================================================================
-   Stages 2–3: Tangerine Calligraphic Ceremony Titles
+   Stage 2: Tangerine Calligraphic Ceremony Title
    ========================================================================== */
 
 .ceremony-script {
@@ -663,11 +638,6 @@ body.is-cover-active .audio-toggle {
   padding: 6px 18px 8px;
   text-wrap: balance;
   text-shadow: 0 1px 0 rgba(255, 248, 236, 0.45);
-}
-
-.stage--marathi .ceremony-script {
-  font-size: clamp(60px, 19.2cqi, 94px);
-  line-height: 0.92;
 }
 
 /* Tangerine Hastmilap scaled with ample right breathing room */
@@ -713,7 +683,7 @@ body.is-cover-active .audio-toggle {
 }
 
 /* ==========================================================================
-   Stage 4: Closing Blessing, Tangerine Signature & "Time till we meet"
+   Stage 3: Closing Blessing, Tangerine Signature & "Time till we meet"
    ========================================================================== */
 
 .closing-message {
@@ -952,16 +922,7 @@ html.js-ready .stage--couple.is-active .anim-plaque {
   animation: gentleRise 950ms var(--ease-out-expo) 2950ms both;
 }
 
-/* --- STAGE 2: SHUBH VIVAH (Slow center-outward antarpat parting: 0.45s -> 2.35s) --- */
-html.js-ready .stage--marathi:not(.is-active) .ceremony-script--marathi {
-  opacity: 0;
-  clip-path: inset(-12% 50% -12% 50%);
-}
-html.js-ready .stage--marathi.is-active .ceremony-script--marathi {
-  animation: antarpatPart 1900ms var(--ease-out-expo) 450ms both;
-}
-
-/* --- STAGE 3: HASTMILAP (Warm diagonal sunbeam & firelight reveal: 0.45s -> 2.30s) --- */
+/* --- STAGE 2: HASTMILAP (Warm diagonal sunbeam & firelight reveal: 0.45s -> 2.30s) --- */
 html.js-ready .stage--hastmilap:not(.is-active) .ceremony-script--hastmilap {
   opacity: 0;
   clip-path: inset(-12% 100% -12% 0);
@@ -970,7 +931,7 @@ html.js-ready .stage--hastmilap.is-active .ceremony-script--hastmilap {
   animation: sunbeamReveal 1850ms var(--ease-calligraphy) 450ms both;
 }
 
-/* Shared graceful details cascade for Stages 2 & 3 */
+/* Graceful details cascade for Stage 2 */
 html.js-ready .stage.is-active .anim-filigree {
   animation: drawFiligree 850ms var(--ease-out-expo) 1950ms both;
 }
@@ -981,7 +942,7 @@ html.js-ready .stage.is-active .anim-line-2 {
   animation: gentleRise 850ms var(--ease-out-expo) 2750ms both;
 }
 
-/* --- STAGE 4: CLOSING (Warm blessing -> Thank you signature -> Live countdown) --- */
+/* --- STAGE 3: CLOSING (Warm blessing -> Thank you signature -> Live countdown) --- */
 html.js-ready .stage--closing:not(.is-active) .anim-thanks {
   opacity: 0;
   clip-path: inset(-12% 100% -12% 0);
@@ -1029,11 +990,6 @@ html.js-ready .stage--closing.is-active .anim-rise-5 {
   100% { opacity: 1; clip-path: inset(-12% 0% -12% 0); }
 }
 
-@keyframes antarpatPart {
-  0%   { opacity: 0.2; clip-path: inset(-12% 50% -12% 50%); filter: blur(1.5px); }
-  100% { opacity: 1; clip-path: inset(-12% 0% -12% 0); filter: blur(0); }
-}
-
 @keyframes sunbeamReveal {
   0%   { opacity: 0.2; clip-path: inset(-12% 100% -12% 0); text-shadow: 0 0 24px rgba(232, 164, 52, 0.55); }
   65%  { opacity: 1; text-shadow: 0 0 14px rgba(232, 164, 52, 0.3); }
@@ -1041,7 +997,7 @@ html.js-ready .stage--closing.is-active .anim-rise-5 {
 }
 
 /* ==========================================================================
-   Centered Pure-Graphic Scroll Prompt (Fades in after 10s idle on Stages 0–3)
+   Centered Pure-Graphic Scroll Prompt (Fades in after 10s idle on Stages 0–2)
    ========================================================================== */
 
 .scroll-prompt {
@@ -1186,7 +1142,7 @@ html.js-ready .stage--closing.is-active .anim-rise-5 {
 }
 
 /* ==========================================================================
-   Five-Dot Navigation Rail — Sleek & Tight to Edge on Mobile
+   Four-Dot Navigation Rail — Sleek & Tight to Edge on Mobile
    ========================================================================== */
 
 .dot-rail {

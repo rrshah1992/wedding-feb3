@@ -1,13 +1,11 @@
 /* ==========================================================================
    Rohan & Manasi — Mobile-First Wedding E-Invite Engine (3rd February 2027)
    - One-stage-per-swipe 900ms cubic-bezier(0.7, 0, 0.2, 1) navigation
-   - Live "Time till we meet" countdown to 3 Feb 2027 9:00 AM IST
+   - Live "Time till we meet" countdown to 3 Feb 2027 12:10 PM IST (Hastmilap)
    - Distinct Canvas 2D directors synced to each ceremony's typography:
        1. Opening (1a & 1b): Sunlit doorway dust + golden calligraphy pen-nib trail
-       2. Shubh Vivah: Sacred rising incense/dhoop light ribbons + samai flame
-          aura + parting golden-emerald antarpat light veil (NO sparkles!)
-       3. Hastmilap: Warm glowing havan embers floating across the ENTIRE page
-       4. Closing: Floating diya & lantern embers + final candle-gold signature
+       2. Hastmilap: Warm glowing havan embers floating across the ENTIRE page
+       3. Closing: Floating diya & lantern embers + final candle-gold signature
    - Strict rule: NOTHING FALLS on any page.
    ========================================================================== */
 
@@ -31,7 +29,6 @@
   const STAGE_NAMES = [
     'Blessing',
     'Rohan and Manasi',
-    'Shubh Vivah',
     'Hastmilap',
     'Closing',
   ];
@@ -101,7 +98,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     10-Second Idle Centered Graphic Scroll Prompt (Stages 0–3 only)
+     10-Second Idle Centered Graphic Scroll Prompt (Stages 0–2 only)
      ------------------------------------------------------------------------ */
   function hideScrollPrompt() {
     if (scrollPromptTimer !== null) {
@@ -211,9 +208,9 @@
   }
 
   /* ------------------------------------------------------------------------
-     Live Countdown: "Time till we meet" -> 3rd February 2027, 9:00 AM IST
+     Live Countdown: "Time till we meet" -> 3rd February 2027, 12:10 PM IST
      ------------------------------------------------------------------------ */
-  const TARGET_EPOCH = new Date('2027-02-03T09:00:00+05:30').getTime();
+  const TARGET_EPOCH = new Date('2027-02-03T12:10:00+05:30').getTime();
   const cdDays = document.getElementById('cdDays');
   const cdHours = document.getElementById('cdHours');
   const cdMins = document.getElementById('cdMins');
@@ -513,33 +510,6 @@
     ctx.restore();
   }
 
-  // Flowing curling incense / morning mist ribbon for Shubh Vivah (no sparkles!)
-  function drawIncenseRibbon(ctx, baseX, baseY, height, amp, freq, phase, width, rgb, alpha) {
-    if (alpha <= 0.006) return;
-    const steps = 28;
-    const grad = ctx.createLinearGradient(baseX, baseY, baseX, baseY - height);
-    grad.addColorStop(0, `rgba(${rgb}, 0)`);
-    grad.addColorStop(0.18, `rgba(${rgb}, ${alpha.toFixed(3)})`);
-    grad.addColorStop(0.68, `rgba(${rgb}, ${(alpha * 0.7).toFixed(3)})`);
-    grad.addColorStop(1, `rgba(${rgb}, 0)`);
-
-    ctx.save();
-    ctx.strokeStyle = grad;
-    ctx.lineWidth = width;
-    ctx.lineCap = 'round';
-    ctx.beginPath();
-    for (let i = 0; i <= steps; i++) {
-      const p = i / steps;
-      const y = baseY - p * height;
-      const sway = Math.sin(p * freq + phase) * amp * (0.35 + p * 0.85);
-      const x = baseX + sway;
-      if (i === 0) ctx.moveTo(x, y);
-      else ctx.lineTo(x, y);
-    }
-    ctx.stroke();
-    ctx.restore();
-  }
-
   function getRelativeBox(stage, selector) {
     const el = stage.querySelector(selector);
     if (!el) return null;
@@ -569,7 +539,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     5 Stage Particle Directors — Synced to Typography
+     4 Stage Particle Directors — Synced to Typography
      ------------------------------------------------------------------------ */
   function startCeremonyParticles(stageIndex) {
     stopParticles();
@@ -634,19 +604,6 @@
           rgb: i % 3 === 0 ? '234, 182, 86' : '212, 152, 62',
         });
       }
-    } else if (mode === 'marathi') {
-      // Sacred morning incense/dhoop wisps rising from the lit brass samai lamp & courtyard edges (ZERO sparkles!)
-      ambient.push(
-        // Main curling wisps rising straight from the lit 5-wick brass samai lamp (~x: 65%, y: 60%)
-        { baseX: w * 0.65, baseY: h * 0.60, height: h * 0.46, amp: 16, freq: 5.2, speed: 0.85, phase: 0.0, width: 10, rgb: '246, 232, 194', alpha: 0.22 },
-        { baseX: w * 0.67, baseY: h * 0.59, height: h * 0.42, amp: 20, freq: 4.5, speed: 0.72, phase: 1.8, width: 6,  rgb: '234, 194, 112', alpha: 0.18 },
-        { baseX: w * 0.63, baseY: h * 0.61, height: h * 0.50, amp: 13, freq: 6.0, speed: 0.95, phase: 3.1, width: 14, rgb: '252, 248, 236', alpha: 0.16 },
-        // Soft morning mist & zari light veils drifting gently near the twin teak pillars
-        { baseX: w * 0.18, baseY: h * 0.70, height: h * 0.52, amp: 14, freq: 3.8, speed: 0.55, phase: 0.9, width: 18, rgb: '218, 236, 224', alpha: 0.18 },
-        { baseX: w * 0.22, baseY: h * 0.68, height: h * 0.46, amp: 12, freq: 4.4, speed: 0.65, phase: 2.5, width: 8,  rgb: '218, 178, 92',  alpha: 0.12 },
-        { baseX: w * 0.82, baseY: h * 0.68, height: h * 0.50, amp: 14, freq: 4.0, speed: 0.58, phase: 4.2, width: 18, rgb: '218, 236, 224', alpha: 0.18 },
-        { baseX: w * 0.78, baseY: h * 0.66, height: h * 0.44, amp: 11, freq: 4.6, speed: 0.68, phase: 5.1, width: 7,  rgb: '218, 178, 92',  alpha: 0.12 }
-      );
     } else if (mode === 'hastmilap') {
       // 30 delicate havan embers drifting gently across the whole page
       for (let i = 0; i < 30; i++) {
@@ -728,26 +685,6 @@
             if (Math.random() < 0.75) emitPenSpark(nibX, nibY, '226, 168, 62', 0.15);
           }
         }
-      } else if (mode === 'marathi') {
-        // Synced soft translucent golden-emerald antarpat veil curtains parting outward (ZERO sparkles!)
-        if (elapsed >= 0.45 && elapsed <= 2.45) {
-          const box = getRelativeBox(stage, '#heading-marathi');
-          if (box) {
-            const p = easeOutExpo(Math.min(1, (elapsed - 0.45) / 1.9));
-            const fade = Math.sin(p * Math.PI);
-            const halfSpan = (box.w * 0.52) * p;
-            const drawVeilEdge = (edgeX) => {
-              const veil = ctx.createLinearGradient(edgeX - 24, box.y, edgeX + 24, box.y);
-              veil.addColorStop(0, 'rgba(218, 178, 92, 0)');
-              veil.addColorStop(0.5, `rgba(218, 178, 92, ${(fade * 0.24).toFixed(3)})`);
-              veil.addColorStop(1, 'rgba(15, 71, 49, 0)');
-              ctx.fillStyle = veil;
-              ctx.fillRect(edgeX - 24, box.y - 16, 48, box.h + 32);
-            };
-            drawVeilEdge(box.cx - halfSpan);
-            drawVeilEdge(box.cx + halfSpan);
-          }
-        }
       } else if (mode === 'hastmilap') {
         // Synced diagonal warm firelight sweep across Hastmilap (0.45s -> 2.30s)
         if (elapsed >= 0.45 && elapsed <= 2.30) {
@@ -811,29 +748,6 @@
           let a = (0.35 + 0.65 * (0.5 + 0.5 * Math.sin(elapsed * 1.4 + p.phase))) * p.alpha;
           a = capIfOverText(p.x, p.y, a, 0.24);
           drawSoftOrb(ctx, p.x, p.y, p.r, p.rgb, a);
-        }
-      } else if (mode === 'marathi') {
-        // Warm breathing flame halo around the 5-wick brass samai lamp
-        const flameBreath = 0.5 + 0.5 * Math.sin(elapsed * 3.1);
-        drawSoftOrb(ctx, w * 0.65, h * 0.615, 22 + flameBreath * 7, '252, 212, 118', 0.24 + flameBreath * 0.1);
-        drawSoftOrb(ctx, w * 0.65, h * 0.615, 10 + flameBreath * 3, '255, 240, 186', 0.32 + flameBreath * 0.1);
-
-        // Ethereal curling sacred incense & morning mist ribbons (ZERO sparkles!)
-        for (const rib of ambient) {
-          const wavePhase = rib.phase - elapsed * rib.speed;
-          const breathAlpha = rib.alpha * (0.72 + 0.28 * Math.sin(elapsed * 0.9 + rib.phase));
-          drawIncenseRibbon(
-            ctx,
-            rib.baseX,
-            rib.baseY,
-            rib.height,
-            rib.amp,
-            rib.freq,
-            wavePhase,
-            rib.width,
-            rib.rgb,
-            breathAlpha
-          );
         }
       } else if (mode === 'hastmilap') {
         // Gentle breathing firelight halo over the sacred havan kund fire
