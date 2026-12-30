@@ -308,11 +308,11 @@ body.is-cover-active .audio-toggle {
 
 .cover-prompt {
   font-family: var(--font-label);
-  font-weight: 500;
-  font-size: clamp(10.5px, 2.85cqi, 12.5px);
-  letter-spacing: 0.22em;
+  font-weight: 700;
+  font-size: clamp(12px, 3.2cqi, 14px);
+  letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: rgba(71, 43, 32, 0.84);
+  color: rgba(38, 20, 15, 0.92);
   user-select: none;
   animation: promptBreath 2.8s ease-in-out infinite;
 }
@@ -398,29 +398,29 @@ body.is-cover-active .audio-toggle {
   font-variant-numeric: tabular-nums;
 }
 
-/* Moment 1: The Blessing (centered in calm upper ivory plaster right of 40% doorway) */
+/* Moment 1: The Blessing (centered in calm upper ivory plaster right of 42% doorway) */
 .copy-zone--blessing {
-  left: 40%;
-  right: 9%;
-  top: 8%;
-  bottom: 43%;
-  gap: 1.7cqh;
+  left: 42%;
+  right: 5%;
+  top: 6.5%;
+  bottom: 42%;
+  gap: 1.45cqh;
 }
 
 /* Stage 1 (1b): The Couple (centered in calm cream plaster right of carved mandir & above samai lamp) */
 .copy-zone--couple {
   left: 41%;
-  right: 9%;
-  top: 11%;
-  bottom: 36%;
-  gap: 1.45cqh;
+  right: 8%;
+  top: 8.5%;
+  bottom: 36.5%;
+  gap: 1.15cqh;
 }
 
 .wedding-lead {
   font-family: var(--font-serif);
   font-style: italic;
-  font-weight: 600;
-  font-size: clamp(16px, 4.3cqi, 21px);
+  font-weight: 700;
+  font-size: clamp(17.5px, 4.7cqi, 22.5px);
   line-height: 1.2;
   letter-spacing: 0.03em;
   color: var(--accent);
@@ -431,14 +431,14 @@ body.is-cover-active .audio-toggle {
   .copy-zone--blessing {
     left: 43%;
     right: 5%;
-    top: 8.5%;
-    bottom: 43%;
+    top: 7%;
+    bottom: 42%;
   }
   .copy-zone--couple {
     left: 44%;
     right: 5%;
-    top: 11%;
-    bottom: 36%;
+    top: 8.5%;
+    bottom: 36.5%;
   }
 }
 
@@ -450,12 +450,12 @@ body.is-cover-active .audio-toggle {
 
 .invocation {
   font-family: var(--font-label);
-  font-weight: 600;
-  font-size: clamp(9.2px, 2.35cqi, 12.2px);
-  letter-spacing: 0.13em;
+  font-weight: 700;
+  font-size: clamp(11px, 2.8cqi, 13.5px);
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--accent);
-  margin-top: -0.5cqh;
+  margin-top: -0.45cqh;
   text-wrap: balance;
 }
 
@@ -464,24 +464,24 @@ body.is-cover-active .audio-toggle {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.55cqh;
+  gap: 0.45cqh;
 }
 
 .blessing-lead,
 .host-line {
   font-family: var(--font-serif);
   font-style: italic;
-  font-weight: 500;
-  font-size: clamp(14.5px, 3.85cqi, 19px);
-  line-height: 1.3;
-  color: var(--muted);
+  font-weight: 700;
+  font-size: clamp(16px, 4.25cqi, 20.5px);
+  line-height: 1.28;
+  color: var(--ink);
 }
 
 .blessing-names {
   font-family: var(--font-serif);
-  font-weight: 600;
-  font-size: clamp(15.5px, 3.9cqi, 21px);
-  line-height: 1.3;
+  font-weight: 700;
+  font-size: clamp(16px, 4.15cqi, 21.5px);
+  line-height: 1.28;
   color: var(--ink);
 }
 
@@ -491,9 +491,9 @@ body.is-cover-active .audio-toggle {
 
 .host-name {
   font-family: var(--font-serif);
-  font-weight: 600;
-  font-size: clamp(17px, 4.35cqi, 23px);
-  line-height: 1.26;
+  font-weight: 700;
+  font-size: clamp(18.5px, 4.75cqi, 24.5px);
+  line-height: 1.24;
   color: var(--hero-color);
   text-wrap: balance;
 }
@@ -502,7 +502,7 @@ body.is-cover-active .audio-toggle {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.25cqh;
+  gap: 0.2cqh;
   font-weight: 400;
 }
 
@@ -527,10 +527,10 @@ body.is-cover-active .audio-toggle {
   display: block;
   font-family: var(--font-serif);
   font-style: italic;
-  font-weight: 500;
-  font-size: clamp(13.8px, 3.55cqi, 17.5px);
-  line-height: 1.3;
-  color: var(--muted);
+  font-weight: 700;
+  font-size: clamp(15.5px, 4.0cqi, 19px);
+  line-height: 1.28;
+  color: var(--ink);
   text-wrap: balance;
   max-width: 28ch;
 }
@@ -540,7 +540,7 @@ body.is-cover-active .audio-toggle {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  margin: 0.35cqh 0 0.05cqh;
+  margin: 0.3cqh 0 0.05cqh;
   color: var(--accent);
 }
 
@@ -561,17 +561,17 @@ body.is-cover-active .audio-toggle {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.5cqh;
-  padding: 1.0cqh 8px;
-  border-top: 1px solid rgba(141, 92, 20, 0.34);
-  border-bottom: 1px solid rgba(141, 92, 20, 0.34);
+  gap: 0.45cqh;
+  padding: 0.9cqh 6px;
+  border-top: 1px solid rgba(141, 92, 20, 0.38);
+  border-bottom: 1px solid rgba(141, 92, 20, 0.38);
 }
 
 .plaque-date {
   font-family: var(--font-label);
-  font-weight: 600;
-  font-size: clamp(10.5px, 2.65cqi, 13.5px);
-  letter-spacing: 0.14em;
+  font-weight: 700;
+  font-size: clamp(12px, 3.05cqi, 14.8px);
+  letter-spacing: 0.11em;
   text-transform: uppercase;
   color: var(--ink);
   white-space: nowrap;
@@ -579,10 +579,10 @@ body.is-cover-active .audio-toggle {
 
 .plaque-venue {
   font-family: var(--font-serif);
-  font-weight: 500;
-  font-size: clamp(12.5px, 3.15cqi, 15.5px);
-  line-height: 1.28;
-  color: var(--muted);
+  font-weight: 700;
+  font-size: clamp(14.5px, 3.7cqi, 17.5px);
+  line-height: 1.26;
+  color: var(--ink);
   text-wrap: balance;
 }
 
@@ -603,9 +603,9 @@ body.is-cover-active .audio-toggle {
 .copy-zone--closing {
   left: 5.5%;
   right: 29%;
-  top: 3%;
+  top: 2.5%;
   bottom: 47%;
-  gap: 0.9cqh;
+  gap: 0.78cqh;
 }
 
 /* Desktop 9:16 exact frame adjustments */
@@ -618,7 +618,7 @@ body.is-cover-active .audio-toggle {
   .copy-zone--closing {
     left: 6%;
     right: 32%;
-    top: 3%;
+    top: 2.5%;
     bottom: 47%;
   }
 }
@@ -658,15 +658,15 @@ body.is-cover-active .audio-toggle {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 1.25cqh;
+  gap: 1.2cqh;
 }
 
 .detail-date {
   font-family: var(--font-label);
-  font-weight: 600;
-  font-size: clamp(11px, 2.85cqi, 14px);
-  line-height: 1.4;
-  letter-spacing: 0.16em;
+  font-weight: 700;
+  font-size: clamp(12.5px, 3.25cqi, 15.5px);
+  line-height: 1.38;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ink);
   text-wrap: balance;
@@ -675,8 +675,8 @@ body.is-cover-active .audio-toggle {
 .detail-time {
   font-family: var(--font-serif);
   font-style: italic;
-  font-weight: 600;
-  font-size: clamp(20px, 5.4cqi, 28px);
+  font-weight: 700;
+  font-size: clamp(21.5px, 5.75cqi, 29.5px);
   line-height: 1.2;
   color: var(--accent);
   text-wrap: balance;
@@ -688,13 +688,13 @@ body.is-cover-active .audio-toggle {
 
 .closing-message {
   font-family: var(--font-serif);
-  font-weight: 600;
-  font-size: clamp(14px, 3.7cqi, 18px);
-  line-height: 1.35;
-  color: var(--ink);
+  font-weight: 700;
+  font-size: clamp(15.5px, 4.05cqi, 19px);
+  line-height: 1.3;
+  color: var(--hero-color);
   text-wrap: balance;
-  max-width: 24ch;
-  text-shadow: 0 1px 10px rgba(215, 200, 184, 0.35);
+  max-width: 26ch;
+  text-shadow: 0 1px 10px rgba(238, 224, 206, 0.42);
 }
 
 .closing-script {
@@ -711,10 +711,10 @@ body.is-cover-active .audio-toggle {
 
 .closing-signoff {
   font-family: var(--font-label);
-  font-weight: 600;
-  font-size: clamp(10.5px, 2.65cqi, 13.5px);
-  line-height: 1.35;
-  letter-spacing: 0.14em;
+  font-weight: 700;
+  font-size: clamp(12px, 3.05cqi, 15px);
+  line-height: 1.32;
+  letter-spacing: 0.11em;
   text-transform: uppercase;
   color: var(--accent);
   text-wrap: balance;
@@ -725,7 +725,7 @@ body.is-cover-active .audio-toggle {
   font-style: normal;
   font-weight: 700;
   font-size: clamp(16px, 4.2cqi, 19.5px);
-  line-height: 1.3;
+  line-height: 1.28;
   color: var(--hero-color);
   text-wrap: balance;
   max-width: 24ch;
@@ -734,23 +734,23 @@ body.is-cover-active .audio-toggle {
 
 /* Live Heirloom Countdown Plaque — Printed directly on the dusk plaster */
 .countdown-box {
-  margin-top: 0.45cqh;
-  padding: 1.05cqh 8px 1.1cqh;
-  border-top: 1px solid rgba(90, 14, 27, 0.36);
-  border-bottom: 1px solid rgba(90, 14, 27, 0.36);
+  margin-top: 0.35cqh;
+  padding: 0.9cqh 6px 0.95cqh;
+  border-top: 1px solid rgba(90, 14, 27, 0.4);
+  border-bottom: 1px solid rgba(90, 14, 27, 0.4);
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.65cqh;
+  gap: 0.55cqh;
   width: 100%;
-  max-width: min(256px, 94%);
+  max-width: min(260px, 95%);
 }
 
 .countdown-label {
   font-family: var(--font-serif);
   font-style: italic;
-  font-weight: 600;
-  font-size: clamp(13.5px, 3.5cqi, 17px);
+  font-weight: 700;
+  font-size: clamp(15.5px, 3.95cqi, 18.5px);
   letter-spacing: 0.02em;
   color: var(--accent);
 }
@@ -771,34 +771,35 @@ body.is-cover-active .audio-toggle {
 
 .countdown-num {
   font-family: var(--font-serif);
-  font-weight: 600;
+  font-weight: 700;
   font-variant-numeric: tabular-nums;
-  font-size: clamp(20px, 5.5cqi, 27px);
+  font-size: clamp(21.5px, 5.8cqi, 28.5px);
   line-height: 1;
   color: var(--hero-color);
 }
 
 .countdown-unit-label {
   font-family: var(--font-label);
-  font-weight: 600;
-  font-size: clamp(8.5px, 2.1cqi, 10.5px);
-  letter-spacing: 0.12em;
+  font-weight: 700;
+  font-size: clamp(10px, 2.5cqi, 12px);
+  letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--muted);
+  color: var(--ink);
   margin-top: 3px;
 }
 
 .countdown-sep {
   font-family: var(--font-serif);
-  font-size: clamp(16px, 4.2cqi, 22px);
-  color: rgba(90, 14, 27, 0.55);
+  font-weight: 700;
+  font-size: clamp(17px, 4.4cqi, 23px);
+  color: rgba(90, 14, 27, 0.65);
   transform: translateY(-4px);
 }
 
 /* Ornate Hand-Painted Crimson & Gold Get Directions Plaque */
 .directions-btn {
   position: relative;
-  margin-top: 0.55cqh;
+  margin-top: 0.4cqh;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -828,12 +829,12 @@ body.is-cover-active .audio-toggle {
   position: relative;
   z-index: 1;
   font-family: var(--font-label);
-  font-weight: 600;
-  font-size: clamp(10.5px, 2.75cqi, 13px);
-  letter-spacing: 0.15em;
+  font-weight: 700;
+  font-size: clamp(11.5px, 3.0cqi, 14px);
+  letter-spacing: 0.13em;
   text-transform: uppercase;
   color: #f8ecd0;
-  text-shadow: 0 1px 4px rgba(32, 8, 10, 0.72);
+  text-shadow: 0 1px 4px rgba(32, 8, 10, 0.78);
   white-space: nowrap;
   transform: translateY(0.5px);
 }
